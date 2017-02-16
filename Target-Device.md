@@ -3,3 +3,9 @@ The target device for Battleship is a 16:9 ratio monitor or laptop screen. Altho
 The user interface will be designed to expect user input to come from a pointing device such as a mouse or trackpad attached to the computer.
 
 While our design targets a laptop or desktop computing environment, we expect that, due to our design choices, a tablet device in the horizontal position will also be able to effectively play the game, though perhaps not optimally.
+
+## Summary
+* 16:9 aspect ratio
+* Horizontal orientation
+* 720 - 1080 resolution
+* Input through pointing device
