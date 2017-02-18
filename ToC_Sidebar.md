@@ -1,0 +1,5 @@
+[Home](https://github.com/OSU-CS361-W17/group21_project2/wiki)
+[Target Device](https://github.com/OSU-CS361-W17/group21_project2/wiki/Target-Device)
+[User Profile](https://github.com/OSU-CS361-W17/group21_project2/wiki/User-Profile)
+[Paper Prototype Finalists](https://github.com/OSU-CS361-W17/group21_project2/wiki/Paper-Prototype-Finalists)
+[12 Paper Prototypes](https://github.com/OSU-CS361-W17/group21_project2/wiki/12-Paper-Prototypes)
