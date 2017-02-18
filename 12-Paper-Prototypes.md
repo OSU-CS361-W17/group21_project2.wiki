@@ -11,7 +11,7 @@ a little faded
 # Ken's 3 paper prototype:
 ## 1. ![](https://github.com/OSU-CS361-W17/group21_project2/blob/master/src/main/resources/public/images/ken1.png)
 ## 2. ![](https://github.com/OSU-CS361-W17/group21_project2/blob/master/src/main/resources/public/images/ken2.png)
-## 3. ---
+## 3. ![](https://github.com/OSU-CS361-W17/group21_project2/blob/master/src/main/resources/public/images/ken3.png)
 
 # Dennie's 3 paper prototype:
 ## 1. ![](https://github.com/jonhadi/group21_project2/blob/master/src/main/resources/public/images/Dennie1.jpg)
